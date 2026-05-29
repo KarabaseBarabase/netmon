@@ -1,0 +1,5 @@
+agent_id=web-01
+hostname=DESKTOP-T3PVIKP
+os=windows
+arch=amd64
+time=2026-05-27T00:46:03+04:00
